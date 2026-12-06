@@ -1,6 +1,6 @@
 # Invisible OBS REC Status Overlay
 
-[![Watch the demo on YouTube](https://youtu.be/AyYgFwqb0pY/hqdefault.jpg)](https://youtu.be/AyYgFwqb0pY)
+[![Watch the demo on YouTube](https://img.youtube.com/vi/AyYgFwqb0pY/hqdefault.jpg)](https://youtu.be/AyYgFwqb0pY)
 
 A lightweight overlay showing **OBS Studio** recording status (`RECORDING` / `NOT RECORDING` / `NO OBS`) via **OBS WebSocket**, with optional screen-capture exclusion (`WDA_EXCLUDEFROMCAPTURE`) and automatic exit when OBS closes.
 
