@@ -56,7 +56,7 @@ if not defined OBS_EXE (
 )
 
 if not defined OBS_EXE (
-    echo [ERROR] Nie udalo sie automatycznie znalezc obs64.exe.
+    echo [ERROR] didn't found obs64.exe.
     pause
     exit /b 1
 )
