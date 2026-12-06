@@ -21,8 +21,10 @@ A lightweight Windows overlay showing **OBS Studio** recording status (`RECORDIN
    
    
    
-   ______________________________________________________________________________________________________________________________________________
- 
+
+
+
+ PL:
  
    # OBS REC Status Overlay
 
